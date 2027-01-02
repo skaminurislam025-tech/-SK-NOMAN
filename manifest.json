@@ -1,8 +1,7 @@
 {
   "name": "AFRIN Commercial Accounting",
   "short_name": "AFRIN",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f3f6fa",
   "theme_color": "#123b66",
